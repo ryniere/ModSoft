@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>38-0-0 Brasileirão · Monte o XI Perfeito da Série A</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="confete"></div>
+
+  <header class="topo">
+    <h1><span class="placar">38<span class="hifen">-</span>0<span class="hifen">-</span>0</span> Brasileirão</h1>
+    <p class="subtitulo">Monte o XI perfeito da Série A e descubra se ele faz a temporada invicta — 38 jogos, 38 vitórias.</p>
+  </header>
+
+  <!-- TELA 1: CONFIGURAÇÃO -->
+  <section id="tela-config" class="tela ativa">
+    <div class="bloco">
+      <h2>1. Escolha a formação</h2>
+      <div id="grade-formacoes" class="grade-formacoes"></div>
+    </div>
+
+    <div class="bloco">
+      <h2>2. Escolha o modo</h2>
+      <div class="grade-modos">
+        <button class="modo selecionado" data-modo="classico">
+          <strong>Clássico</strong>
+          <span>Avaliações e estrelas à mostra. Monte o time mais forte possível.</span>
+        </button>
+        <button class="modo" data-modo="especialista">
+          <strong>Especialista</strong>
+          <span>Avaliações escondidas. Você escolhe no puro conhecimento de futebol.</span>
+        </button>
+      </div>
+    </div>
+
+    <button id="btn-comecar" class="btn-principal">Começar a montar ⚽</button>
+  </section>
+
+  <!-- TELA 2: DRAFT -->
+  <section id="tela-draft" class="tela">
+    <div class="draft-layout">
+      <!-- Campo -->
+      <div class="lado-campo">
+        <div class="status-draft">
+          <span id="contador-picks">0 / 11 escolhidos</span>
+          <span id="modo-atual" class="tag"></span>
+        </div>
+        <div id="campo" class="campo"></div>
+        <button id="btn-simular" class="btn-principal" disabled>Simular temporada 🏆</button>
+        <button id="btn-recomecar" class="btn-secundario">Recomeçar</button>
+      </div>
+
+      <!-- Sorteio -->
+      <div class="lado-sorteio">
+        <div id="painel-clube" class="painel-clube vazio">
+          <p class="dica-sorteio">Gire para sortear um clube lendário e escolha um jogador para uma vaga aberta.</p>
+        </div>
+        <button id="btn-girar" class="btn-girar">🎲 Girar clube</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TELA 3: RESULTADO -->
+  <section id="tela-resultado" class="tela">
+    <div id="caixa-resultado" class="caixa-resultado"></div>
+    <button id="btn-jogar-novamente" class="btn-principal">Jogar novamente</button>
+  </section>
+
+  <footer class="rodape">
+    <p>Inspirado em <a href="https://38-0-0.com/" target="_blank" rel="noopener">38-0-0.com</a> · feito para o Campeonato Brasileiro Série A. Avaliações são aproximações nostálgicas, não dados oficiais.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
